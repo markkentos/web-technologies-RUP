@@ -45,8 +45,9 @@
             <img class="hero__image" src="img/hero-illustration.png" width="842" height="198" alt="">
         </section>
 
-        <section class="offers" id="offers" aria-label="Предложения планетария">
+        <section class="offers" id="offers">
             <div class="container offers__grid">
+                <h2 class="sr-only">Предложения планетария</h2>
                 <article class="offer offer--light">
                     <h2 class="offer__title">Для парочек</h2>
                     <p class="offer__text">Ночи наблюдения за звездами</p>
@@ -101,7 +102,8 @@
                         </span>
                     </p>
                     <div class="event__actions">
-                        <select class="field event__date" aria-label="Выбрать дату">
+                        <label class="sr-only" for="event-date-1">Дата посещения</label>
+                        <select class="field event__date" id="event-date-1" name="date">
                             <option value="" selected>Выбрать дату</option>
                         </select>
                         <button class="button event__buy" type="button">Купить билет</button>
@@ -128,7 +130,8 @@
                         </span>
                     </p>
                     <div class="event__actions">
-                        <select class="field event__date" aria-label="Выбрать дату">
+                        <label class="sr-only" for="event-date-2">Дата посещения</label>
+                        <select class="field event__date" id="event-date-2" name="date">
                             <option value="" selected>Выбрать дату</option>
                         </select>
                         <button class="button event__buy" type="button">Купить билет</button>
@@ -155,7 +158,8 @@
                         </span>
                     </p>
                     <div class="event__actions">
-                        <select class="field event__date" aria-label="Выбрать дату">
+                        <label class="sr-only" for="event-date-3">Дата посещения</label>
+                        <select class="field event__date" id="event-date-3" name="date">
                             <option value="" selected>Выбрать дату</option>
                         </select>
                         <button class="button event__buy" type="button">Купить билет</button>
@@ -210,11 +214,13 @@
 
         <section class="reviews" id="reviews">
             <div class="container">
-                <h2 class="section-title">Отзывы и отметки</h2>
+                <div class="reviews__header">
+                    <h2 class="section-title">Отзывы и отметки</h2>
 
-                <div class="reviews__arrows">
-                    <button class="reviews__arrow" type="button" aria-label="Предыдущий отзыв">&#8249;</button>
-                    <button class="reviews__arrow" type="button" aria-label="Следующий отзыв">&#8250;</button>
+                    <div class="reviews__arrows">
+                        <button class="reviews__arrow" type="button" aria-label="Предыдущий отзыв">&#8249;</button>
+                        <button class="reviews__arrow" type="button" aria-label="Следующий отзыв">&#8250;</button>
+                    </div>
                 </div>
 
                 <figure class="review-photo">
@@ -297,13 +303,16 @@
 
                 <div class="booking__body">
                     <form class="booking__form" action="#" method="post">
-                    <input class="field booking__input" type="text" name="name" placeholder="Введите ваше имя" aria-label="Ваше имя" required>
-                    <input class="field booking__input" type="tel" name="phone" placeholder="Номер телефона" aria-label="Номер телефона" required>
-                    <select class="field booking__date" name="date" aria-label="Дата посещения">
-                        <option value="" selected>Дата посещения</option>
-                    </select>
-                    <button class="button booking__submit" type="submit">Отправить</button>
-                    <small class="booking__note">*Нажимая на&nbsp;кнопку, вы&nbsp;соглашаетесь с&nbsp;<a class="booking__policy-link" href="#">политикой конфиденциальности</a></small>
+                        <label class="sr-only" for="booking-name">Ваше имя</label>
+                        <input class="field booking__input" type="text" id="booking-name" name="name" placeholder="Введите ваше имя" required>
+                        <label class="sr-only" for="booking-phone">Номер телефона</label>
+                        <input class="field booking__input" type="tel" id="booking-phone" name="phone" placeholder="Номер телефона" required>
+                        <label class="sr-only" for="booking-date">Дата посещения</label>
+                        <select class="field booking__date" id="booking-date" name="date">
+                            <option value="" selected>Дата посещения</option>
+                        </select>
+                        <button class="button booking__submit" type="submit">Отправить</button>
+                        <small class="booking__note">*Нажимая на&nbsp;кнопку, вы&nbsp;соглашаетесь с&nbsp;<a class="booking__policy-link" href="#">политикой конфиденциальности</a></small>
                     </form>
 
                     <picture>
@@ -359,7 +368,7 @@
 
                 <form class="subscribe" action="#" method="post">
                     <h2 class="subscribe__title">Подписаться на&nbsp;рассылку</h2>
-                    <label class="subscribe__label" for="subscribe-email">Электронная почта</label>
+                    <label class="sr-only" for="subscribe-email">Электронная почта</label>
                     <input class="field subscribe__input" type="email" id="subscribe-email" name="email" placeholder="Электронная почта">
                     <button class="button subscribe__button" type="submit">Подписаться</button>
                 </form>

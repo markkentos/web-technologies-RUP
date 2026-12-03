@@ -107,6 +107,19 @@ a {
   text-decoration: none;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
 .container {
   max-width: 138rem;
   margin-inline: auto;
@@ -265,7 +278,7 @@ main > section {
 
 .offers__grid {
   display: grid;
-  grid-template-columns: 42rem 1fr;
+  grid-template-columns: minmax(16rem, 42rem) minmax(0, 1fr);
   gap: 3rem;
 }
 
@@ -407,7 +420,7 @@ main > section {
 
 .event {
   display: grid;
-  grid-template-columns: 32rem 24rem 1fr;
+  grid-template-columns: minmax(16rem, 32rem) minmax(12rem, 24rem) minmax(18rem, 1fr);
   column-gap: 4.8rem;
   row-gap: 2.4rem;
   margin-top: 6.4rem;
@@ -488,7 +501,7 @@ main > section {
 
 .event__date {
   flex: 0 1 22rem;
-  min-width: 16rem;
+  min-width: 11rem;
 }
 
 .event__actions {
@@ -508,7 +521,7 @@ main > section {
 
 .promotions .container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 3rem;
 }
 
@@ -556,23 +569,24 @@ main > section {
 }
 
 .reviews .container {
-  position: relative;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 3rem;
 }
 
-.reviews .section-title {
+.reviews__header {
   grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3.2rem;
   margin-bottom: 3.2rem;
 }
 
 .reviews__arrows {
-  position: absolute;
-  top: 0.8rem;
-  right: 2rem;
   display: flex;
   gap: 0.8rem;
+  margin-left: auto;
 }
 
 .reviews__arrow {
@@ -728,7 +742,7 @@ details[open] .faq__question {
 
 .booking__body {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: 6.4rem;
   margin-top: 4.8rem;
 }
@@ -843,6 +857,7 @@ details[open] .faq__question {
   align-items: center;
   gap: 2.4rem;
   flex: 1;
+  min-width: 0;
   max-width: 90rem;
   background-color: var(--color-light);
   border-radius: 3.2rem;
@@ -854,15 +869,6 @@ details[open] .faq__question {
   font-size: 2rem;
   line-height: 1.2;
   color: var(--color-accent);
-}
-
-.subscribe__label {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  white-space: nowrap;
 }
 
 .subscribe__input {
