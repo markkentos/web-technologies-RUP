@@ -10,6 +10,8 @@
 </head>
 <body>
 
+    <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
     <header class="header">
         <nav class="header__nav container">
             <a class="header__logo" href="#home">
@@ -25,23 +27,26 @@
                 <li><a class="header__menu-link" href="#contacts">Контакты</a></li>
             </ul>
 
-            <a class="header__messenger" href="#" aria-label="Написать в WhatsApp">
+            <a class="header__messenger" href="#">
                 <img src="img/whatsapp.svg" width="28" height="28" alt="">
+                <span class="sr-only">Написать в WhatsApp</span>
             </a>
-            <a class="header__messenger" href="#" aria-label="Написать в Telegram">
+            <a class="header__messenger" href="#">
                 <img src="img/telegram.svg" width="28" height="28" alt="">
+                <span class="sr-only">Написать в Telegram</span>
             </a>
             <a class="header__phone" href="tel:+78123363636">(812) 336 36 36</a>
             <a class="button header__cta" href="#booking">Купить билет</a>
-            <button class="header__burger" type="button" aria-label="Открыть меню">
+            <button class="header__burger" type="button">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                     <path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
                 </svg>
+                <span class="sr-only">Открыть меню</span>
             </button>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
 
         <section class="hero" id="home">
             <h1 class="hero__title">Раскройте тайны звезд с&nbsp;помощью <span class="hero__accent">Celestia</span></h1>
@@ -50,9 +55,9 @@
             <img class="hero__image" src="img/hero-illustration.png" width="842" height="198" alt="">
         </section>
 
-        <section class="offers" id="offers">
+        <section class="offers" id="offers" aria-labelledby="offers-title">
             <div class="container offers__grid">
-                <h2 class="sr-only">Предложения планетария</h2>
+                <h2 class="sr-only" id="offers-title">Предложения планетария</h2>
                 <article class="offer offer--light">
                     <h2 class="offer__title">Для парочек</h2>
                     <p class="offer__text">Ночи наблюдения за звездами</p>
@@ -77,9 +82,9 @@
             </div>
         </section>
 
-        <section class="events" id="events">
+        <section class="events" id="events" aria-labelledby="events-title">
             <div class="container">
-                <h2 class="section-title">События</h2>
+                <h2 class="section-title" id="events-title">События</h2>
 
                 <div class="events__tabs">
                     <button class="events__tab events__tab--active" type="button">Программы</button>
@@ -175,9 +180,9 @@
             </div>
         </section>
 
-        <section class="promotions" id="promotions">
+        <section class="promotions" id="promotions" aria-labelledby="promotions-title">
             <div class="container">
-                <h2 class="section-title">Акции и скидки</h2>
+                <h2 class="section-title" id="promotions-title">Акции и скидки</h2>
 
                 <article class="promo">
                     <picture>
@@ -217,10 +222,10 @@
             </div>
         </section>
 
-        <section class="reviews" id="reviews">
+        <section class="reviews" id="reviews" aria-labelledby="reviews-title">
             <div class="container">
                 <div class="reviews__header">
-                    <h2 class="section-title">Отзывы и отметки</h2>
+                    <h2 class="section-title" id="reviews-title">Отзывы и отметки</h2>
 
                     <div class="reviews__arrows">
                         <button class="reviews__arrow" type="button" aria-label="Предыдущий отзыв">&#8249;</button>
@@ -280,9 +285,9 @@
             </div>
         </section>
 
-        <section class="faq" id="faq">
+        <section class="faq" id="faq" aria-labelledby="faq-title">
             <div class="container">
-                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <h2 class="section-title" id="faq-title">Часто задаваемые вопросы</h2>
 
                 <details class="faq__item" open>
                     <summary class="faq__question">Какие выставки и&nbsp;события, посвященные космосу, проходят в&nbsp;планетарии?</summary>
@@ -301,9 +306,9 @@
             </div>
         </section>
 
-        <section class="booking" id="booking">
+        <section class="booking" id="booking" aria-labelledby="booking-title">
             <div class="container">
-                <h2 class="section-title booking__title">Ваш билет в&nbsp;космос&nbsp;&mdash; быстрая запись на&nbsp;экскурсию</h2>
+                <h2 class="section-title booking__title" id="booking-title">Ваш билет в&nbsp;космос&nbsp;&mdash; быстрая запись на&nbsp;экскурсию</h2>
                 <p class="booking__text">Запишитесь на&nbsp;экскурсию в&nbsp;планетарий. Просто укажите ваше имя, электронную почту и&nbsp;дату, и&nbsp;мы&nbsp;свяжемся с&nbsp;вами для подтверждения</p>
 
                 <div class="booking__body">
@@ -328,9 +333,9 @@
             </div>
         </section>
 
-        <section class="contacts" id="contacts">
+        <section class="contacts" id="contacts" aria-labelledby="contacts-title">
             <div class="container">
-                <h2 class="section-title">Как нас найти?</h2>
+                <h2 class="section-title" id="contacts-title">Как нас найти?</h2>
                 <div class="map" role="img" aria-label="Карта Екатеринбурга с отметкой планетария Celestia на улице Маршала Жукова"></div>
             </div>
         </section>
@@ -346,23 +351,28 @@
                 </address>
 
                 <ul class="socials">
-                    <li><a class="socials__link" href="#" aria-label="Мы в Facebook">
+                    <li><a class="socials__link" href="#">
                         <img src="img/facebook.svg" width="36" height="36" alt="">
+                        <span class="sr-only">Мы в Facebook</span>
                     </a></li>
-                    <li><a class="socials__link" href="#" aria-label="Мы в Instagram">
+                    <li><a class="socials__link" href="#">
                         <img src="img/instagram.svg" width="36" height="36" alt="">
+                        <span class="sr-only">Мы в Instagram</span>
                     </a></li>
-                    <li><a class="socials__link" href="#" aria-label="Мы на YouTube">
+                    <li><a class="socials__link" href="#">
                         <img src="img/youtube.svg" width="36" height="36" alt="">
+                        <span class="sr-only">Мы на YouTube</span>
                     </a></li>
                 </ul>
 
                 <div class="footer__contacts">
-                    <a class="footer__messenger" href="#" aria-label="Написать в WhatsApp">
+                    <a class="footer__messenger" href="#">
                         <img src="img/whatsapp.svg" width="28" height="28" alt="">
+                        <span class="sr-only">Написать в WhatsApp</span>
                     </a>
-                    <a class="footer__messenger" href="#" aria-label="Написать в Telegram">
+                    <a class="footer__messenger" href="#">
                         <img src="img/telegram.svg" width="28" height="28" alt="">
+                        <span class="sr-only">Написать в Telegram</span>
                     </a>
                     <a class="footer__phone" href="tel:+78123363636">+7 (812) 336 36 36</a>
                 </div>

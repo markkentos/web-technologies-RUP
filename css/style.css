@@ -30,8 +30,11 @@
   --color-black: #000000;
   --color-white-30: rgba(255, 255, 255, 0.3);
   --color-white-40: rgba(255, 255, 255, 0.4);
+  --color-white-60: rgba(255, 255, 255, 0.6);
   --color-black-10: rgba(0, 0, 0, 0.1);
   --color-black-40: rgba(0, 0, 0, 0.4);
+  --color-black-50: rgba(0, 0, 0, 0.5);
+  --color-black-60: rgba(0, 0, 0, 0.6);
   --color-gray-30: rgba(39, 36, 36, 0.3);
   --font-display: "Unbounded", "Arial", sans-serif;
   --font-text: "Montserrat", "Arial", sans-serif;
@@ -102,6 +105,30 @@ a {
   text-decoration: none;
 }
 
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 0.2rem solid currentColor;
+  outline-offset: 0.2rem;
+}
+
+.skip-link {
+  position: absolute;
+  top: 1.6rem;
+  left: 1.6rem;
+  z-index: 10;
+  transform: translateY(-300%);
+  font-size: 1.4rem;
+  color: var(--color-light);
+  background-color: var(--color-accent);
+  border-radius: 2.4rem;
+  padding: 1.2rem 2.4rem;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
 img {
   max-width: 100%;
 }
@@ -160,13 +187,17 @@ main > section {
   font-weight: 500;
   color: var(--color-light);
   background-color: transparent;
-  border: 0.1rem solid var(--color-white-30);
+  border: 0.1rem solid var(--color-white-40);
   border-radius: 3rem;
   padding: 1.2rem 2rem;
 }
 
 .field::placeholder {
-  color: var(--color-white-40);
+  color: var(--color-white-60);
+}
+
+.field:focus {
+  border-color: var(--color-white-60);
 }
 
 .circle-link {
@@ -368,7 +399,7 @@ main > section {
   font-weight: 700;
   color: var(--color-light);
   background-color: transparent;
-  border: 0.1rem solid var(--color-white-30);
+  border: 0.1rem solid var(--color-white-40);
   border-radius: 3rem;
   padding: 1rem 1.8rem;
   cursor: pointer;
@@ -419,7 +450,7 @@ main > section {
   font-size: 1rem;
   font-weight: 500;
   text-transform: uppercase;
-  color: var(--color-white-40);
+  color: var(--color-white-60);
 }
 
 .event__description {
@@ -620,7 +651,7 @@ main > section {
 .review__role {
   font-size: 1rem;
   font-weight: 500;
-  color: var(--color-black-40);
+  color: var(--color-black-60);
 }
 
 .review__quote {
@@ -701,7 +732,7 @@ details[open] .faq__question {
 .booking__note {
   margin-top: 0.8rem;
   font-weight: 400;
-  color: var(--color-white-40);
+  color: var(--color-white-60);
 }
 
 /* Карта */
@@ -777,7 +808,7 @@ details[open] .faq__question {
 .footer__policy {
   font-size: 1.2rem;
   font-weight: 400;
-  color: var(--color-white-40);
+  color: var(--color-white-60);
 }
 
 .subscribe {
@@ -801,11 +832,11 @@ details[open] .faq__question {
 .subscribe__input {
   width: 100%;
   color: var(--color-gray);
-  border-color: var(--color-gray-30);
+  border-color: var(--color-black-50);
 }
 
 .subscribe__input::placeholder {
-  color: var(--color-black-40);
+  color: var(--color-black-60);
 }
 
 .subscribe__button {
