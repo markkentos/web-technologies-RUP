@@ -10,240 +10,235 @@
 </head>
 <body>
 
-    <header>
-        <nav>
-            <a href="#home">Celestia</a>
+    <header class="header">
+        <nav class="header__nav">
+            <a class="header__logo" href="#home">Celestia</a>
 
-            <ul>
-                <li><a href="#home">Главная</a></li>
-                <li><a href="#events">События</a></li>
-                <li><a href="#promotions">Акции</a></li>
-                <li><a href="#reviews">Отзывы</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#contacts">Контакты</a></li>
+            <ul class="header__menu">
+                <li><a class="header__menu-link" href="#home">Главная</a></li>
+                <li><a class="header__menu-link" href="#events">События</a></li>
+                <li><a class="header__menu-link" href="#promotions">Акции</a></li>
+                <li><a class="header__menu-link" href="#reviews">Отзывы</a></li>
+                <li><a class="header__menu-link" href="#faq">FAQ</a></li>
+                <li><a class="header__menu-link" href="#contacts">Контакты</a></li>
             </ul>
 
-            <a href="#">WhatsApp</a>
-            <a href="#">Telegram</a>
-
-            <a href="tel:+78123363636">(812) 336 36 36</a>
-
-            <a href="#booking">Купить билет</a>
+            <a class="header__messenger" href="#">WhatsApp</a>
+            <a class="header__messenger" href="#">Telegram</a>
+            <a class="header__phone" href="tel:+78123363636">(812) 336 36 36</a>
+            <a class="button header__cta" href="#booking">Купить билет</a>
         </nav>
     </header>
 
     <main>
 
-        <section id="home">
-            <h1>Раскройте тайны звезд с помощью Celestia</h1>
-            <p>Мы проводим специальные мероприятия, такие как ночи наблюдения за звездами, лекции и&nbsp;многое&nbsp;другое</p>
-            <a href="#offers">Подробнее</a>
+        <section class="hero" id="home">
+            <h1 class="hero__title">Раскройте тайны звезд с&nbsp;помощью <span class="hero__accent">Celestia</span></h1>
+            <p class="hero__text">Мы проводим специальные мероприятия, такие как ночи наблюдения за звездами, лекции и&nbsp;многое&nbsp;другое</p>
+            <a class="button hero__button" href="#offers">Подробнее</a>
         </section>
 
-        <section id="offers" aria-label="Предложения планетария">
-            <article>
-                <h2>Для парочек</h2>
-                <p>Ночи наблюдения за звездами</p>
-                <a href="#booking" aria-label="Записаться">&#8599;</a>
+        <section class="offers" id="offers" aria-label="Предложения планетария">
+            <article class="offer offer--light">
+                <h2 class="offer__title">Для парочек</h2>
+                <p class="offer__text">Ночи наблюдения за звездами</p>
+                <a class="circle-link offer__link" href="#booking" aria-label="Записаться">&#8599;</a>
             </article>
-            <article>
-                <h2>20%</h2>
-                <p>Скидка пенсионерам</p>
-                <a href="#promotions" aria-label="Подробнее об акции">&#8599;</a>
+            <article class="offer offer--accent">
+                <h2 class="offer__title">20%</h2>
+                <p class="offer__text">Скидка пенсионерам</p>
+                <a class="circle-link offer__link" href="#promotions" aria-label="Подробнее об акции">&#8599;</a>
             </article>
-            <article>
-                <h2>Онлайн-прогулка</h2>
-                <ul>
-                    <li>&gt;50 залов</li>
-                    <li>&gt;100 программ про&nbsp;Вселенную</li>
-                    <li>&gt;20 телескопов</li>
+            <article class="offer offer--dark">
+                <h2 class="offer__title">Онлайн-прогулка</h2>
+                <ul class="offer__stats">
+                    <li class="offer__stat"><span class="offer__stat-value">&gt;50</span> залов</li>
+                    <li class="offer__stat"><span class="offer__stat-value">&gt;100</span> программ про&nbsp;Вселенную</li>
+                    <li class="offer__stat"><span class="offer__stat-value">&gt;20</span> телескопов</li>
                 </ul>
             </article>
         </section>
 
-        <section id="events">
-            <h2>События</h2>
+        <section class="events" id="events">
+            <h2 class="section-title">События</h2>
 
-            <div>
-                <button type="button">Программы</button>
-                <button type="button">Мероприятия</button>
-                <button type="button">Лекции</button>
+            <div class="events__tabs">
+                <button class="events__tab events__tab--active" type="button">Программы</button>
+                <button class="events__tab" type="button">Мероприятия</button>
+                <button class="events__tab" type="button">Лекции</button>
             </div>
 
-            <article>
-                <span>7+</span>
-                <p>Полнокупольная программа</p>
-                <h3>Прогулка по звездному небу</h3>
-                <p>Мы предлагаем вам прогуляться по самым ярким созвездиям северного полушария, насладиться петербургским звездным небом всех сезонов, пополюбоваться Млечным Путем и, конечно, загадать заветное желание на&nbsp;«падающую» звезду</p>
-                <p>
-                    <span>400&nbsp;₽</span>
-                    <span>600&nbsp;₽</span>
+            <article class="event">
+                <span class="event__age">7+</span>
+                <p class="event__category">Полнокупольная программа</p>
+                <h3 class="event__title">Прогулка по звездному небу</h3>
+                <p class="event__description">Мы предлагаем вам прогуляться по самым ярким созвездиям северного полушария, насладиться петербургским звездным небом всех сезонов, пополюбоваться Млечным Путем и, конечно, загадать заветное желание на&nbsp;«падающую» звезду</p>
+                <p class="event__prices">
+                    <span class="event__price">400&nbsp;₽</span>
+                    <span class="event__price">600&nbsp;₽</span>
                 </p>
-                <select aria-label="Выбрать дату">
+                <select class="field event__date" aria-label="Выбрать дату">
                     <option value="" selected>Выбрать дату</option>
                 </select>
-                <button type="button">Купить билет</button>
+                <button class="button event__buy" type="button">Купить билет</button>
             </article>
 
-            <article>
-                <span>4+</span>
-                <p>Детская интерактивная программа</p>
-                <h3>Путешествие по Солнечной системе</h3>
-                <p>Программа для самых юных посетителей, где можно весело и&nbsp;увлекательно совершить экспедицию на&nbsp;космическом корабле к&nbsp;удивительным планетам. Узнаем, какая из&nbsp;планет самая большая, а&nbsp;какая ближе всего находится к&nbsp;Солнцу</p>
-                <p>
-                    <span>400&nbsp;₽</span>
-                    <span>600&nbsp;₽</span>
+            <article class="event">
+                <span class="event__age">4+</span>
+                <p class="event__category">Детская интерактивная программа</p>
+                <h3 class="event__title">Путешествие по Солнечной системе</h3>
+                <p class="event__description">Программа для самых юных посетителей, где можно весело и&nbsp;увлекательно совершить экспедицию на&nbsp;космическом корабле к&nbsp;удивительным планетам. Узнаем, какая из&nbsp;планет самая большая, а&nbsp;какая ближе всего находится к&nbsp;Солнцу</p>
+                <p class="event__prices">
+                    <span class="event__price">400&nbsp;₽</span>
+                    <span class="event__price">600&nbsp;₽</span>
                 </p>
-                <select aria-label="Выбрать дату">
+                <select class="field event__date" aria-label="Выбрать дату">
                     <option value="" selected>Выбрать дату</option>
                 </select>
-                <button type="button">Купить билет</button>
+                <button class="button event__buy" type="button">Купить билет</button>
             </article>
 
-            <article>
-                <span>10+</span>
-                <p>Полнокупольная программа</p>
-                <h3>Темная астрономия</h3>
-                <p>До&nbsp;появления науки как таковой мы&nbsp;обращались к&nbsp;мифам. На&nbsp;программе «Мифы и&nbsp;легенды звёздного неба» мы&nbsp;узнаем, как люди древности использовали мифологическое мышление в&nbsp;попытках понять, каково место человека во&nbsp;Вселенной&hellip;</p>
-                <p>
-                    <span>400&nbsp;₽</span>
-                    <span>600&nbsp;₽</span>
+            <article class="event">
+                <span class="event__age">10+</span>
+                <p class="event__category">Полнокупольная программа</p>
+                <h3 class="event__title">Темная астрономия</h3>
+                <p class="event__description">До&nbsp;появления науки как таковой мы&nbsp;обращались к&nbsp;мифам. На&nbsp;программе «Мифы и&nbsp;легенды звёздного неба» мы&nbsp;узнаем, как люди древности использовали мифологическое мышление в&nbsp;попытках понять, каково место человека во&nbsp;Вселенной&hellip;</p>
+                <p class="event__prices">
+                    <span class="event__price">400&nbsp;₽</span>
+                    <span class="event__price">600&nbsp;₽</span>
                 </p>
-                <select aria-label="Выбрать дату">
+                <select class="field event__date" aria-label="Выбрать дату">
                     <option value="" selected>Выбрать дату</option>
                 </select>
-                <button type="button">Купить билет</button>
+                <button class="button event__buy" type="button">Купить билет</button>
             </article>
 
-            <button type="button">Показать еще</button>
+            <button class="button button--light events__more" type="button">Показать еще</button>
         </section>
 
-        <section id="promotions">
-            <h2>Акции и скидки</h2>
+        <section class="promotions" id="promotions">
+            <h2 class="section-title">Акции и скидки</h2>
 
-            <article>
-                <h3>Скидка для пенсионеров</h3>
-                <p>Все пенсионеры получат 20% скидку на&nbsp;билет при посещении планетария</p>
-                <a href="#booking" aria-label="Подробнее об акции">&#8599;</a>
+            <article class="promo">
+                <h3 class="promo__title">Скидка для пенсионеров</h3>
+                <p class="promo__text">Все пенсионеры получат 20% скидку на&nbsp;билет при посещении планетария</p>
+                <a class="circle-link promo__link" href="#booking" aria-label="Подробнее об акции">&#8599;</a>
             </article>
 
-            <article>
-                <h3>Пакет ко&nbsp;дню рождения</h3>
-                <p>В&nbsp;свой день рождения посетители получают экскурсию по&nbsp;планетарию</p>
-                <a href="#booking" aria-label="Подробнее об акции">&#8599;</a>
+            <article class="promo">
+                <h3 class="promo__title">Пакет ко&nbsp;дню рождения</h3>
+                <p class="promo__text">В&nbsp;свой день рождения посетители получают экскурсию по&nbsp;планетарию</p>
+                <a class="circle-link promo__link" href="#booking" aria-label="Подробнее об акции">&#8599;</a>
             </article>
 
-            <article>
-                <h3>Акция «День семьи»</h3>
-                <p>В&nbsp;воскресенье семьи с&nbsp;двумя детьми получают карту звездного неба</p>
-                <a href="#booking" aria-label="Подробнее об акции">&#8599;</a>
+            <article class="promo">
+                <h3 class="promo__title">Акция «День семьи»</h3>
+                <p class="promo__text">В&nbsp;воскресенье семьи с&nbsp;двумя детьми получают карту звездного неба</p>
+                <a class="circle-link promo__link" href="#booking" aria-label="Подробнее об акции">&#8599;</a>
             </article>
         </section>
 
-        <section id="reviews">
-            <h2>Отзывы и отметки</h2>
+        <section class="reviews" id="reviews">
+            <h2 class="section-title">Отзывы и отметки</h2>
 
-            <div>
-                <button type="button" aria-label="Предыдущий отзыв">&#8249;</button>
-                <button type="button" aria-label="Следующий отзыв">&#8250;</button>
+            <div class="reviews__arrows">
+                <button class="reviews__arrow" type="button" aria-label="Предыдущий отзыв">&#8249;</button>
+                <button class="reviews__arrow" type="button" aria-label="Следующий отзыв">&#8250;</button>
             </div>
 
-            <div>
-                <span>#stellarium</span>
-                <span>#планетарий</span>
+            <div class="review-photo">
+                <span class="review-photo__tag">#stellarium</span>
+                <span class="review-photo__tag review-photo__tag--accent">#планетарий</span>
             </div>
 
-            <figure>
-                <figcaption>
-                    <h3>Михаил П.</h3>
-                    <p>Фрилансер</p>
+            <figure class="review">
+                <figcaption class="review__author">
+                    <h3 class="review__name">Михаил П.</h3>
+                    <p class="review__role">Фрилансер</p>
                 </figcaption>
-                <blockquote>
+                <blockquote class="review__quote">
                     <p>Виды из&nbsp;телескопа были невероятными, а&nbsp;викторины для детей были веселыми и&nbsp;интерактивными.</p>
                     <p>Я&nbsp;настоятельно рекомендую планетарий всем, кто хочет почувствовать незабываемое впечатление и&nbsp;познать немного про&nbsp;нашу вселенную!</p>
                 </blockquote>
             </figure>
 
-            <div>
-                <span>#stellarium</span>
-                <p>Всем советую посетить!</p>
+            <div class="review-photo">
+                <span class="review-photo__tag">#stellarium</span>
+                <p class="review-photo__caption">Всем советую посетить!</p>
             </div>
 
-            <figure>
-                <figcaption>
-                    <h3>Елена П.</h3>
-                    <p>Домохозяйка</p>
+            <figure class="review">
+                <figcaption class="review__author">
+                    <h3 class="review__name">Елена П.</h3>
+                    <p class="review__role">Домохозяйка</p>
                 </figcaption>
-                <blockquote>
+                <blockquote class="review__quote">
                     <p>Мы&nbsp;пришли с&nbsp;детьми разного возраста, и&nbsp;все они были в&nbsp;восторге от&nbsp;того, что увидели.</p>
                     <p>Малышам с&nbsp;удовольствием изучали планеты и&nbsp;звезды, а&nbsp;также задавали вопросы астрономам, которые с&nbsp;радостью отвечали на&nbsp;них.</p>
                 </blockquote>
             </figure>
         </section>
 
-        <section id="faq">
-            <h2>Часто задаваемые вопросы</h2>
+        <section class="faq" id="faq">
+            <h2 class="section-title">Часто задаваемые вопросы</h2>
 
-            <details open>
-                <summary>Какие выставки и&nbsp;события, посвященные космосу, проходят в&nbsp;планетарии?</summary>
-                <p>Выставка фотографий и&nbsp;изображений космических объектов, интерактивные демонстрации о&nbsp;нашей Солнечной системе, путешествиях по&nbsp;галактикам и&nbsp;другим небесным телам. Также проводятся лекции и&nbsp;семинары о&nbsp;космической науке и&nbsp;астрономии, а&nbsp;иногда даже организуются ночные наблюдения за&nbsp;звездами.</p>
+            <details class="faq__item" open>
+                <summary class="faq__question">Какие выставки и&nbsp;события, посвященные космосу, проходят в&nbsp;планетарии?</summary>
+                <p class="faq__answer">Выставка фотографий и&nbsp;изображений космических объектов, интерактивные демонстрации о&nbsp;нашей Солнечной системе, путешествиях по&nbsp;галактикам и&nbsp;другим небесным телам. Также проводятся лекции и&nbsp;семинары о&nbsp;космической науке и&nbsp;астрономии, а&nbsp;иногда даже организуются ночные наблюдения за&nbsp;звездами.</p>
             </details>
 
-            <details>
-                <summary>Какие возможности есть для детей на&nbsp;выставках в&nbsp;планетарии?</summary>
+            <details class="faq__item">
+                <summary class="faq__question">Какие возможности есть для детей на&nbsp;выставках в&nbsp;планетарии?</summary>
             </details>
 
-            <details>
-                <summary>Какова стоимость посещения выставок и&nbsp;событий в&nbsp;планетарии?</summary>
+            <details class="faq__item">
+                <summary class="faq__question">Какова стоимость посещения выставок и&nbsp;событий в&nbsp;планетарии?</summary>
             </details>
 
-            <button type="button">Показать еще</button>
+            <button class="button faq__more" type="button">Показать еще</button>
         </section>
 
-        <section id="booking">
-            <h2>Ваш билет в&nbsp;космос&nbsp;&mdash; быстрая запись на&nbsp;экскурсию</h2>
-            <p>Запишитесь на&nbsp;экскурсию в&nbsp;планетарий. Просто укажите ваше имя, электронную почту и&nbsp;дату, и&nbsp;мы&nbsp;свяжемся с&nbsp;вами для подтверждения</p>
+        <section class="booking" id="booking">
+            <h2 class="section-title booking__title">Ваш билет в&nbsp;космос&nbsp;&mdash; быстрая запись на&nbsp;экскурсию</h2>
+            <p class="booking__text">Запишитесь на&nbsp;экскурсию в&nbsp;планетарий. Просто укажите ваше имя, электронную почту и&nbsp;дату, и&nbsp;мы&nbsp;свяжемся с&nbsp;вами для подтверждения</p>
 
-            <form action="#" method="post">
-                <input type="text" name="name" placeholder="Введите ваше имя" aria-label="Ваше имя" required>
-                <input type="tel" name="phone" placeholder="Номер телефона" aria-label="Номер телефона" required>
-                <select name="date" aria-label="Дата посещения">
+            <form class="booking__form" action="#" method="post">
+                <input class="field booking__input" type="text" name="name" placeholder="Введите ваше имя" aria-label="Ваше имя" required>
+                <input class="field booking__input" type="tel" name="phone" placeholder="Номер телефона" aria-label="Номер телефона" required>
+                <select class="field booking__date" name="date" aria-label="Дата посещения">
                     <option value="" selected>Дата посещения</option>
                 </select>
-                <button type="submit">Отправить</button>
-                <small>*Нажимая на&nbsp;кнопку, вы&nbsp;соглашаетесь с&nbsp;<a href="#">политикой конфиденциальности</a></small>
+                <button class="button booking__submit" type="submit">Отправить</button>
+                <small class="booking__note">*Нажимая на&nbsp;кнопку, вы&nbsp;соглашаетесь с&nbsp;<a class="booking__policy-link" href="#">политикой конфиденциальности</a></small>
             </form>
-
         </section>
 
-        <section id="contacts">
-            <h2>Как нас найти?</h2>
+        <section class="contacts" id="contacts">
+            <h2 class="section-title">Как нас найти?</h2>
         </section>
 
     </main>
 
-    <footer>
-        <address>
-            Екатеринбург, ул.&nbsp;Маршала Жукова, дом&nbsp;12
-        </address>
+    <footer class="footer">
+        <address class="footer__address">Екатеринбург, ул.&nbsp;Маршала Жукова, дом&nbsp;12</address>
 
-        <ul>
-            <li><a href="#">Facebook</a></li>
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">YouTube</a></li>
+        <ul class="socials">
+            <li><a class="socials__link" href="#">Facebook</a></li>
+            <li><a class="socials__link" href="#">Instagram</a></li>
+            <li><a class="socials__link" href="#">YouTube</a></li>
         </ul>
 
-        <a href="#">WhatsApp</a>
-        <a href="#">Telegram</a>
-        <a href="tel:+78123363636">+7 (812) 336 36 36</a>
+        <a class="footer__messenger" href="#">WhatsApp</a>
+        <a class="footer__messenger" href="#">Telegram</a>
+        <a class="footer__phone" href="tel:+78123363636">+7 (812) 336 36 36</a>
 
-        <a href="#">Политика конфиденциальности</a>
+        <a class="footer__policy" href="#">Политика конфиденциальности</a>
 
-        <form action="#" method="post">
-            <h2>Подписаться на&nbsp;рассылку</h2>
-            <label for="subscribe-email">Электронная почта</label>
-            <input type="email" id="subscribe-email" name="email" placeholder="Электронная почта">
-            <button type="submit">Подписаться</button>
+        <form class="subscribe" action="#" method="post">
+            <h2 class="subscribe__title">Подписаться на&nbsp;рассылку</h2>
+            <label class="subscribe__label" for="subscribe-email">Электронная почта</label>
+            <input class="field subscribe__input" type="email" id="subscribe-email" name="email" placeholder="Электронная почта">
+            <button class="button subscribe__button" type="submit">Подписаться</button>
         </form>
     </footer>
 
