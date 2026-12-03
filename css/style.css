@@ -178,17 +178,30 @@ main > section {
 .header__nav {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 2.4rem;
 }
 
 .header__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
   font-family: var(--font-display);
   font-size: 2rem;
   font-weight: 700;
 }
 
+.header__logo-icon {
+  display: block;
+}
+
+.header__messenger img {
+  display: block;
+}
+
 .header__menu {
   display: flex;
+  flex-wrap: wrap;
   gap: 3.2rem;
   margin-inline: auto;
 }
@@ -206,16 +219,28 @@ main > section {
 }
 
 .hero {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   max-width: 138rem;
   min-height: 44rem;
   margin: 2.4rem auto 0;
+  overflow: hidden;
   color: var(--color-gray);
   background-color: var(--color-light);
   border-radius: 4.8rem;
   padding: 4.8rem;
+}
+
+.hero__image {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 63%;
+  max-width: 84.2rem;
+  height: auto;
+  pointer-events: none;
 }
 
 .hero__title {
@@ -279,6 +304,17 @@ main > section {
   padding-block: 6.4rem;
 }
 
+.offer__heading {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.offer__icon {
+  display: block;
+  flex-shrink: 0;
+}
+
 .offer__title {
   max-width: 16rem;
   font-size: 3.2rem;
@@ -299,7 +335,9 @@ main > section {
 
 .offer__stats {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 3.2rem;
 }
 
@@ -369,15 +407,31 @@ main > section {
 
 .event {
   display: grid;
-  grid-template-columns: 32rem 1fr;
-  column-gap: 6.4rem;
+  grid-template-columns: 32rem 24rem 1fr;
+  column-gap: 4.8rem;
   row-gap: 2.4rem;
   margin-top: 6.4rem;
 }
 
-.event__age {
+.event__media {
+  position: relative;
   grid-column: 1;
-  grid-row: 1;
+  grid-row: 1 / 4;
+}
+
+.event__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2.4rem;
+}
+
+.event__age {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  z-index: 1;
   display: inline-block;
   width: 3.2rem;
   height: 3.2rem;
@@ -391,8 +445,8 @@ main > section {
 }
 
 .event__category {
-  grid-column: 1;
-  grid-row: 2;
+  grid-column: 2;
+  grid-row: 1;
   font-size: 1.2rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -400,39 +454,48 @@ main > section {
 }
 
 .event__title {
-  grid-column: 1;
-  grid-row: 3;
+  grid-column: 2;
+  grid-row: 2;
 }
 
 .event__description {
-  grid-column: 2;
-  grid-row: 1 / 3;
+  grid-column: 3;
+  grid-row: 1;
   max-width: 86rem;
   font-size: 1.6rem;
   font-weight: 400;
 }
 
 .event__prices {
-  grid-column: 2;
-  grid-row: 3;
+  grid-column: 3;
+  grid-row: 2;
   display: flex;
   align-items: center;
   gap: 4rem;
 }
 
 .event__price {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
   font-size: 1.6rem;
   font-weight: 500;
 }
 
+.event__price-icon {
+  display: block;
+}
+
 .event__date {
-  width: 22rem;
+  flex: 0 1 22rem;
+  min-width: 16rem;
 }
 
 .event__actions {
-  grid-column: 2;
-  grid-row: 4;
+  grid-column: 3;
+  grid-row: 3;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 2.4rem;
@@ -454,12 +517,22 @@ main > section {
 }
 
 .promo {
-  position: relative;
-  min-height: 26rem;
   color: var(--color-light);
   background-color: var(--color-accent);
   border-radius: 3.2rem;
-  padding: 3.2rem;
+}
+
+.promo__image {
+  display: block;
+  width: 100%;
+  height: 24rem;
+  object-fit: cover;
+  border-radius: 3.2rem 3.2rem 0 0;
+}
+
+.promo__body {
+  position: relative;
+  padding: 2.4rem 3.2rem 3.2rem;
 }
 
 .promo__title {
@@ -473,6 +546,7 @@ main > section {
   margin-top: 1.6rem;
   font-size: 1.4rem;
   font-weight: 400;
+  padding-right: 5.6rem;
 }
 
 .promo__link {
@@ -516,6 +590,7 @@ main > section {
 }
 
 .review-photo {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -523,9 +598,26 @@ main > section {
   gap: 1.2rem;
   min-height: 36rem;
   color: var(--color-light);
-  background-color: var(--color-gray);
   border-radius: 3.2rem;
-  padding: 2.4rem;
+  overflow: hidden;
+}
+
+.review-photo__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.review-photo__tags {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
 }
 
 .review-photo__tag {
@@ -560,6 +652,17 @@ main > section {
 }
 
 .review__author {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.review__avatar {
+  display: block;
+  border-radius: 50%;
+}
+
+.review__person {
   display: grid;
   gap: 0.4rem;
 }
@@ -619,12 +722,19 @@ details[open] .faq__question {
 
 .booking__text {
   max-width: 56rem;
-  margin-top: 4.8rem;
   font-size: 1.6rem;
   font-weight: 400;
 }
 
+.booking__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 6.4rem;
+  margin-top: 4.8rem;
+}
+
 .booking__form {
+  grid-column: 1;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -639,11 +749,33 @@ details[open] .faq__question {
   width: 100%;
 }
 
+.booking__image {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 34rem;
+  object-fit: cover;
+  border-radius: 3.2rem;
+}
+
 .booking__note {
   margin-top: 0.8rem;
   font-size: 1.2rem;
   font-weight: 400;
   color: var(--color-white-40);
+}
+
+.map {
+  height: 44.4rem;
+  margin-top: 4.8rem;
+  background-color: var(--color-gray);
+  background-image: url("../img/map.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 3.2rem;
 }
 
 .footer {
@@ -670,13 +802,23 @@ details[open] .faq__question {
 }
 
 .footer__address {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
   font-style: normal;
   font-size: 1.6rem;
   font-weight: 500;
 }
 
-.socials__link,
-.footer__messenger,
+.footer__pin {
+  display: block;
+}
+
+.socials__link img,
+.footer__messenger img {
+  display: block;
+}
+
 .footer__phone {
   font-size: 1.4rem;
   font-weight: 500;
